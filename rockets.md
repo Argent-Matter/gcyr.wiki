@@ -1,5 +1,3 @@
-# ROCKETS
-
 when building a rocket, you need to have a proper weight-thrust balance.
 > you can check this in the menu when you shift right click/open your inventory while sitting on a scanned rocket.
 
