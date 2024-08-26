@@ -10,4 +10,5 @@ craft a space station package and put it in the first slot of the packager GUI. 
 
 Now you can go to your rocket, insert the package and the keycard the Space Station Packager gave you, and launch your new space station!
 > **remember to _be on the rocket as you launch the station_, as it WILL leave without you and take your new space station with it.**
+
 ![rocket launch](https://github.com/user-attachments/assets/6025872f-1b20-46fb-bc6a-f272ff3bfd2d)
