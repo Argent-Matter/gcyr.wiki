@@ -12,3 +12,8 @@ Now you can go to your rocket, insert the package and the keycard the Space Stat
 > **remember to _be on the rocket as you launch the station_, as it WILL leave without you and take your new space station with it.**
 
 ![rocket launch](https://github.com/user-attachments/assets/6025872f-1b20-46fb-bc6a-f272ff3bfd2d)
+
+The space station will automatically be built when you teleport into the dimension.
+Remember to brake before landing so you don't blow it all up.
+
+**Have fun!**
